@@ -111,6 +111,15 @@ html body #gg-core .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 html body #gg-core .cta a{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none}
 html body #gg-core .cta a.p{background:#FBBF24;color:#0A1630}
 html body #gg-core .cta a.s{border:1px solid #93C5FD;color:#DBEAFE}
+html body #gg-core .sp{margin-top:22px;background:#06213F;border:1px solid #2DD4BF;border-radius:20px;padding:18px 18px 8px}
+html body #gg-core .sp h3{color:#fff;font-size:clamp(19px,2vw,23px);margin:0 0 12px;word-break:keep-all}
+html body #gg-core .sp h3 em{font-style:normal;color:#FDE68A}
+html body #gg-core .sp ol{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:8px 18px}
+@media(min-width:640px){html body #gg-core .sp ol{grid-template-columns:1fr 1fr}}
+html body #gg-core .sp li{counter-increment:s;position:relative;padding:0 0 10px 38px;border-bottom:1px dashed #1E4D8C}
+html body #gg-core .sp li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:1px;font:800 15px/1.4 "IBM Plex Mono",monospace;color:#0A1630;background:#5EEAD4;border-radius:8px;padding:1px 5px}
+html body #gg-core .sp b{display:block;color:#fff;font-size:15.5px;word-break:keep-all}
+html body #gg-core .sp span{color:#BFDBFE;font-size:13.5px;line-height:1.5;word-break:keep-all}
 html body #gg-core .gen{background:#071631;border:1px solid #24508F;border-radius:20px;padding:18px}
 html body #gg-core .gen h3{color:#fff;margin:0 0 6px;font-size:19px}
 html body #gg-core .gen p{color:#BFDBFE;font-size:14px;margin:0 0 12px}
@@ -120,6 +129,7 @@ html body #gg-core .gen select,html body #gg-core .gen input[type=text]{width:10
 html body #gg-core .gen .row{display:grid;gap:8px;margin-bottom:10px}
 html body #gg-core .gen .err{color:#FCD34D;font-size:13.5px;min-height:18px;margin:4px 0}
 html body #gg-core .gen pre{max-height:240px;overflow:auto;background:#020817;color:#A7F3D0;border-radius:12px;padding:12px;font:12.5px/1.5 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;word-break:break-all;margin:8px 0}
+@media(min-width:1000px){html body #gg-core .top{align-items:stretch}html body #gg-core .gen{display:flex;flex-direction:column}html body #gg-core .gen pre{flex:1 1 0;min-height:240px;max-height:none}}
 html body #gg-core .gen .btns{display:flex;gap:8px;flex-wrap:wrap}
 html body #gg-core .gen button{min-height:44px;padding:0 18px;border-radius:999px;border:0;font-weight:800;cursor:pointer}
 html body #gg-core .gen button#gc-dl{background:#0F766E;color:#fff}
@@ -444,6 +454,21 @@ html body .gg-cta2 a{display:inline-flex;align-items:center;min-height:48px;padd
 <li><b>4층 · 필요할 때 더하는 제휴 장비·관제</b><span>차세대 방화벽·웹방화벽·EDR·24시간 관제·양자내성암호를 회사 규모에 맞춰 추가합니다.</span></li>
 </ol>
 <div class="cta"><a class="p" href="#gc-gen">지금 우리 회사 방화벽 규칙 만들기</a><a class="s" href="#gg-ask">GUARD CORE 무료 적용 상담</a></div>
+<div class="sp" id="gc-special" aria-labelledby="gc-special-h">
+<h3 id="gc-special-h">해킹 방어 방화벽이 <em>더 특별한 이유 10가지</em></h3>
+<ol>
+<li><b>설정 파일이 바로 나온다</b><span>설명서가 아니라 실행 가능한 규칙 파일을 손에 쥡니다.</span></li>
+<li><b>입력값이 밖으로 안 나간다</b><span>규칙은 이 화면 안에서 만들어지고 어디로도 전송되지 않습니다.</span></li>
+<li><b>되돌리기가 함께 들어 있다</b><span>적용 전 자동 백업과 복원 명령이 파일 안에 있습니다.</span></li>
+<li><b>윈도·리눅스 모두 지원</b><span>PowerShell과 nftables 두 가지로 사무실·서버를 함께 지킵니다.</span></li>
+<li><b>숨긴 것 없는 규칙</b><span>한 줄 한 줄 읽고 확인할 수 있어 담당자가 검증할 수 있습니다.</span></li>
+<li><b>나가는 길까지 막는다</b><span>들어오는 공격뿐 아니라 밖으로 새는 파일 공유·텔넷도 차단합니다.</span></li>
+<li><b>국제 기본 원칙 위에 설계</b><span>NIST·CISA·KISA가 권하는 기본 차단·최소 허용을 따랐습니다.</span></li>
+<li><b>업종 위험도를 반영한다</b><span>50개 업종 × 3개 규모별로 정책과 가격이 달라집니다.</span></li>
+<li><b>장비 없이 오늘 시작</b><span>이미 있는 PC·서버 방화벽을 켜는 것부터라 첫 비용이 낮습니다.</span></li>
+<li><b>정부 지원까지 한 번에</b><span>최대 80% 보안 지원사업 신청을 GIP 보안관이 무료로 대행합니다.</span></li>
+</ol>
+</div>
 </div>
 <div class="gen" id="gc-gen">
 <h3>GUARD CORE 방화벽 규칙 생성기</h3>
