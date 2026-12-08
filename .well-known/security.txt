@@ -1,0 +1,6 @@
+Contact: mailto:chochanwoo7114@gmail.com
+Contact: tel:+82-2-783-3114
+Expires: 2027-12-07T23:59:00.000Z
+Preferred-Languages: ko, en
+Canonical: https://gipguard.kr/.well-known/security.txt
+Policy: https://gipguard.kr/#gg-faq
