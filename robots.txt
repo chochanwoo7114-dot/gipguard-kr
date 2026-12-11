@@ -3,3 +3,5 @@ Allow: /
 Disallow: /sns/
 
 Sitemap: https://gipguard.kr/sitemap.xml
+
+#DaumWebMasterTool:67f577de670a17102d58904b458a86493d3a6fc40597f65dbb7d097035056718:uEwY9d4V/BGPkzpGIDivrQ==
