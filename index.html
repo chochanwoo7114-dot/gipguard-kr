@@ -427,7 +427,7 @@ html body .gg-cta2 a{display:inline-flex;align-items:center;min-height:48px;padd
 
 <header class="gg gg-head" style="margin:0!important"><div class="w">
 <a class="gg-brand" href="#gg-top" aria-label="GIP 보안관 첫 화면"><img src="guard-mark-240.webp" width="42" height="47" alt="" decoding="async" style="width:42px;height:auto;flex:none"><span><b>GIP 보안관</b><small>GIP GUARD · 해킹 보안관</small></span></a>
-<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-core">자체 방화벽 CORE</a><a href="#gg-value">가성비 10</a><a href="#gg-shift">공장 멈춤 경보</a><a href="#gg-brief">위협 브리핑</a><a href="#gg-dmg">피해 20</a><a href="#gg-why">이유 20</a><a href="#gg-12">12대 강점</a><a href="#gg-kit">업종별 맞춤</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-price">가격</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
+<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-core">자체 방화벽 CORE</a><a href="#gg-value">가성비 10</a><a href="#gg-shift">공장 멈춤 경보</a><a href="#gg-iis">윈도 서버 긴급 경보</a><a href="#gg-brief">위협 브리핑</a><a href="#gg-dmg">피해 20</a><a href="#gg-why">이유 20</a><a href="#gg-12">12대 강점</a><a href="#gg-kit">업종별 맞춤</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-price">가격</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
 </div></header>
 
 <main id="main" class="gg" style="margin-top:0!important">
@@ -583,6 +583,23 @@ html body .gg-cta2 a{display:inline-flex;align-items:center;min-height:48px;padd
 <ol><li><b>업무망과 생산·주문망 분리</b> — 한 곳이 감염돼도 공장·결제까지 번지지 않게 나눕니다.</li><li><b>원격 접속 잠그기</b> — 외부에 열린 접속을 줄이고 관리자·원격 계정에 2단계 인증을 겁니다.</li><li><b>끊어 둔 백업과 복구 시험</b> — 랜섬웨어가 닿지 않는 별도 백업을 만들고, 실제로 되살아나는지 정기적으로 시험합니다.</li><li><b>단말 이상 행동 탐지(EDR)</b> — 백신이 놓치는 암호화·확산 움직임을 잡아 차단합니다.</li><li><b>비상 차단 순서 미리 정하기</b> — 누가 어느 망을 끊고, 언제 KISA(118)에 신고하며, 어떤 순서로 재가동할지 정해 둡니다.</li></ol>
 <div class="gg-cta2"><a href="#gg-ask" style="background:#15803D;color:#fff">무료 공격표면 점검 신청</a><a href="#gg-prod" style="border:1px solid #BBF7D0;color:#DCFCE7">4대 보안 상품 보기</a></div></div>
 </div></div></section>
+
+<section class="sec" id="gg-iis" aria-labelledby="gg-iis-h"><div class="w">
+<span class="eye" style="color:#B91C1C">긴급 경보 · 2026-12-15</span>
+<h2 id="gg-iis-h">미국 정부 80여 곳 뚫은 윈도 서버 취약점 — 우리 회사 서버도 오늘 점검하세요</h2>
+<p>마이크로소프트는 12월 8일 .NET Framework의 ASP.NET에서 로그인 없이 서버를 장악할 수 있는 취약점 「네메시스(NemesIIS, CVE-2026-142748, 위험도 9.8점/10점)」를 고쳤습니다. 보안 업체 인프러워치는 패치 공개 약 하루 뒤부터 13시간이 채 안 되는 사이, 중국어를 쓰는 공격자가 AI 도구로 미국 연방·주·지방정부 65개 기관의 서버 81대에 웹셸(원격 조종 파일)을 심었다고 밝혔습니다. 미국 사이버안보청(CISA)은 연방기관에 12월 12일까지 패치하라고 지시했습니다.</p>
+<p><b>왜 중소기업 일인가:</b> 윈도 서버(IIS)에 ASP.NET으로 만든 홈페이지·쇼핑몰·그룹웨어·ERP 웹 화면은 국내 중소기업과 공공기관에도 흔합니다. 공격자는 기관 크기를 가리지 않고 패치 안 된 서버를 자동으로 찾아냅니다.</p>
+<ol style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;padding:0;list-style:none;margin:14px 0">
+<li style="border:1px solid #cbd5e1;border-top:4px solid #B91C1C;border-radius:12px;padding:14px 16px;background:#fff"><b>① 해당 여부 확인</b><br>윈도 서버의 IIS에서 ASP.NET(.NET Framework 3.5·4.x)으로 돌아가는 웹 화면이 있는지 확인합니다. 외주 업체가 만든 홈페이지라면 업체에 바로 묻습니다.</li>
+<li style="border:1px solid #cbd5e1;border-top:4px solid #B91C1C;border-radius:12px;padding:14px 16px;background:#fff"><b>② 업데이트 두 가지 모두</b><br>12월 .NET Framework 보안 업데이트와 12월 10일 나온 윈도 긴급 업데이트(별도 IIS 취약점 CVE-2026-105519)를 모두 설치하고 재부팅합니다. 하나만 깔면 구멍이 남습니다.</li>
+<li style="border:1px solid #cbd5e1;border-top:4px solid #B91C1C;border-radius:12px;padding:14px 16px;background:#fff"><b>③ 이미 들어왔는지 점검</b><br>패치는 새 침입을 막을 뿐, 이미 심어진 웹셸은 지우지 않습니다. 웹 폴더에 최근 생긴 낯선 파일과 서버 로그의 이상 요청을 확인합니다.</li>
+<li style="border:1px solid #cbd5e1;border-top:4px solid #B91C1C;border-radius:12px;padding:14px 16px;background:#fff"><b>④ 서버 열쇠 교체</b><br>공격자들은 ASP.NET 머신 키를 노렸습니다. 업데이트는 키를 바꾸지 않으므로, 훔친 키로 패치된 서버에 다시 들어올 수 있습니다. 키를 새로 만들어 교체합니다.</li>
+<li style="border:1px solid #cbd5e1;border-top:4px solid #B91C1C;border-radius:12px;padding:14px 16px;background:#fff"><b>⑤ 오래된 서버 따로 판단</b><br>윈도 서버 2012·2012 R2는 이번 업데이트 목록에 없습니다. 안전하다고 단정하지 말고 교체 또는 웹방화벽 차단을 검토합니다.</li>
+</ol>
+<p><b>보안관이 도와드리는 것:</b> 외부에서 보이는 우리 회사 서버 목록 확인 → 패치 여부 점검 → 웹셸 흔적 검사 → 키 교체 안내까지 한 번에 진행합니다. 당장 패치가 어려운 서버는 「보안관 라이트」 클라우드 웹방화벽으로 먼저 막을 수 있습니다.</p>
+<p><a href="mailto:news@dailypress.co.kr?subject=%5BGIP%20%EB%B3%B4%EC%95%88%EA%B4%80%5D%20%EC%9C%88%EB%8F%84%20%EC%84%9C%EB%B2%84(IIS)%20%EA%B8%B4%EA%B8%89%20%EC%A0%90%EA%B2%80%20%EC%8B%A0%EC%B2%AD&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%3A%0A%EB%8B%B4%EB%8B%B9%EC%9E%90%C2%B7%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A3%BC%EC%86%8C%3A%0A%EC%84%9C%EB%B2%84%20%EC%A2%85%EB%A5%98(%EC%95%84%EB%8A%94%20%EB%A7%8C%ED%81%BC)%3A" style="display:inline-block;background:#B91C1C;color:#fff;border-radius:10px;padding:11px 18px;font-weight:700;text-decoration:none">윈도 서버 긴급 점검 신청 →</a> <a href="#gg-diag" style="margin-left:10px">3분 보안 자가 진단</a> · <a href="tel:0227833114">02-783-3114</a></p>
+<p style="font-size:13px;color:#64748b">근거: 마이크로소프트 12월 보안 업데이트(CVE-2026-142748, CVE-2026-105519), 미국 CISA 악용 취약점 목록, 인프러워치·소크레이더 공개 분석(2026-12-11~14). 피해 기관 수는 조사 업체마다 집계 기준이 다릅니다.</p>
+</div></section>
 
 <section class="sec" id="gg-brief" aria-labelledby="gg-brief-h"><div class="w">
 <span class="eye">THREAT BRIEFING · 2026-12-08</span>
