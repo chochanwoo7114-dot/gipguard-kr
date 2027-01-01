@@ -86,7 +86,7 @@ def html():
         best = ' best' if pid=='GRD-Q10' else ''
         L.append(f'<li class="pc{best}"><span class="k">{k:02d}</span><h4>{name}</h4><p>{desc}</p><p class="pr"><b>{won(vat(price))}</b><small>({won(price)} + 부가세)</small></p><div class="act"><a class="buy" href="https://www.gipax.kr/pay/#{pid}">결제하기</a>{link}</div></li>')
     L.append('</ul>')
-    L.append('<p class="fine">판매: 지팍스(GIPAX) · 결제는 지팍스 결제 센터에서 진행합니다. 자료 상품은 결제 후 이메일로 보내 드리고, 원격 작업 상품은 결제 후 일정을 잡아 10영업일 안에 결과물을 드립니다. 모든 작업은 회사가 동의한 범위에서만 하며, 허락 없는 해킹 시도는 하지 않습니다. 보안 상품은 위험을 줄이는 수단이며 사고가 전혀 일어나지 않는다고 약속하지 않습니다. 사고가 나면 KISA 118로 먼저 신고하세요.</p>')
+    L.append('<p class="fine">판매: 국회일보사 · 결제는 지팍스 결제 센터에서 진행합니다. 자료 상품은 결제 후 이메일로 보내 드리고, 원격 작업 상품은 결제 후 일정을 잡아 10영업일 안에 결과물을 드립니다. 모든 작업은 회사가 동의한 범위에서만 하며, 허락 없는 해킹 시도는 하지 않습니다. 보안 상품은 위험을 줄이는 수단이며 사고가 전혀 일어나지 않는다고 약속하지 않습니다. 사고가 나면 KISA 118로 먼저 신고하세요.</p>')
     L.append('</div></section>')
     L.append('<!-- Q10:END -->')
     return '\n'.join(L)
