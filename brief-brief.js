@@ -6,6 +6,8 @@ function f(v,u){return u==='원'?(v>=1e4?won(v):Math.round(v).toLocaleString('ko
 var I=[].slice.call(R.querySelectorAll('.bf-in input')),N=[].slice.call(R.querySelectorAll('.bf-r [data-i]'));
 function go(){var a=I.map(function(i){var v=parseFloat(i.value);return isFinite(v)&&v>=0?Math.min(v,1e12):0});N.forEach(function(n){var q=o.f[+n.dataset.i];if(q)n.textContent=f(q.apply(0,a),n.dataset.u)})}
 I.forEach(function(i){i.addEventListener('input',go)});go();
+/* 공용 간격 맞추기가 묶음 안쪽을 벌려 놓지 않게 되돌린다 */
+var z=0;function un(n){if(z<600&&n!==R&&n.getAttribute&&n.getAttribute('style')){z++;n.removeAttribute('style')}}R.querySelectorAll('[style]').forEach(un);new MutationObserver(function(m){m.forEach(function(x){un(x.target)})}).observe(R,{subtree:true,attributes:true,attributeFilter:['style']});
 /* 근거 100: 첫 화면이 무거운 홈은 눌렀을 때 가져온다 */
 function fill(cb){var h=R.querySelector('.bf-g[data-src]');if(!h)return cb&&cb();fetch(h.dataset.src).then(function(r){return r.json()}).then(function(j){h.removeAttribute('data-src');h.textContent='';var n=1;j.forEach(function(g,k){var d=D.createElement('details'),s=D.createElement('summary'),l=D.createElement('ol');d.open=!k;s.textContent=g[0];l.start=n;n+=g[1].length;g[1].forEach(function(t){var i=D.createElement('li');i.textContent=t;l.append(i)});d.append(s,l);h.append(d)});cb&&cb()}).catch(function(){h.textContent='불러오지 못했습니다. 잠시 뒤 다시 눌러 주세요.'})}
 var ld=R.querySelector('.bf-ld');if(ld)ld.onclick=function(){fill()};
